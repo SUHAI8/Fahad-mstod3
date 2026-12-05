@@ -10,13 +10,13 @@ client.on('ready', async () => {
   console.log(`تم التشغيل بنجاح: ${client.user.tag}`);
 
   const rpc = new RichPresence(client)
-    .setApplicationId('ضع_هنا_رقم_Application_ID')
+    .setApplicationId('1578914421391237203')
     .setType('PLAYING')
-    .setName('اسم اللعبة أو التطبيق')
+    .setName('505')
     .setDetails('السطر الأول')
     .setState('السطر الثاني')
     .setStartTimestamp(Date.now())
-    .setAssetsLargeImage('اسم_الصورة_الكبيرة')
+    .setAssetsLargeImage('img_3398')
     .addButton('اسم الزر', 'https://example.com');
 
   client.user.setActivity(rpc);
