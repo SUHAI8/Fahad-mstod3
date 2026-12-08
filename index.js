@@ -16,7 +16,7 @@ client.on('ready', async () => {
     .setDetails('شيله بن جخدب')
     .setState('Arctic Monkeys')
     .setStartTimestamp(Date.now())
-    .setAssetsLargeImage('اسم_الصورة_الجديد')
+    .setAssetsLargeImage('img_5158')
     .addButton('Listen on Spotify', 'https://open.spotify.com/track/0BxE4FqsDD1Ot4YuBXwAP8');
 
   client.user.setActivity(rpc);
