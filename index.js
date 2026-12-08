@@ -4,20 +4,29 @@ app.get('/', (req, res) => res.send('RPC is Alive!'));
 app.listen(process.env.PORT || 3000);
 
 const { Client, RichPresence } = require('discord.js-selfbot-v13');
-const client = new Client({ checkUpdate: false });
+
+const client = new Client({
+  checkUpdate: false,
+  ws: {
+    properties: {
+      browser: 'Discord Client',
+      os: 'Windows',
+      device: 'Discord Client'
+    }
+  }
+});
 
 client.on('ready', async () => {
-  console.log(`Logged in successfully as ${client.user.tag}`);
+  console.log(`Logged in as ${client.user.tag}`);
 
   const rpc = new RichPresence(client)
     .setApplicationId('1578914421391237203')
-    .setType('LISTENING')
-    .setName('Spotify')
-    .setDetails('شيله بن جخدب')
-    .setState('Arctic Monkeys')
+    .setType('PLAYING')
+    .setName('Visual Studio Code')
+    .setDetails('Developing on PC')
+    .setState('Online')
     .setStartTimestamp(Date.now())
-    .setAssetsLargeImage('img_5158')
-    .addButton('Listen on Spotify', 'https://open.spotify.com/track/0BxE4FqsDD1Ot4YuBXwAP8');
+    .setAssetsLargeImage('img_5158');
 
   client.user.setActivity(rpc);
 });
