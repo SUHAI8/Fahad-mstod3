@@ -13,7 +13,7 @@ client.on('ready', async () => {
     .setApplicationId('1578914421391237203')
     .setType('LISTENING')
     .setName('Spotify')
-    .setDetails('505')
+    .setDetails('شيله بن جخدب')
     .setState('Arctic Monkeys')
     .setStartTimestamp(Date.now())
     .setAssetsLargeImage('img_3398')
